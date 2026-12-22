@@ -4,30 +4,15 @@ Radio, antenne, telefoni e firmware per cose che non dovrebbero averne uno. Di g
 
 [www.pietromezza.com](https://www.pietromezza.com) · [LinkedIn](https://www.linkedin.com/in/pietro-mezzaroba/) · [Telegram](https://t.me/pietromezza) · [Email](mailto:pietromezza@gmail.com)
 
-## Tre app Android per la radio e il cielo
+## Tre app Android dove il colore è un dato
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://pietromezzaroba.github.io/aerei-radar/"><img src="https://pietromezzaroba.github.io/aerei-radar/img/mappa.webp" alt="Aerei Radar: aerei di prova sul golfo di Napoli, con nominativo, quota e scia" width="100%"></a>
-      <h3><a href="https://pietromezzaroba.github.io/aerei-radar/">Aerei Radar</a></h3>
-      Una chiavetta RTL-SDR nella USB-C e gli aerei ADS-B compaiono sulla mappa. Decoder dump1090-fa nell'app, mappa anche offline, nessun servizio di tracciamento.
-      <br><br><a href="https://github.com/PietroMezzaroba/aerei-radar">Codice</a> · <a href="https://github.com/PietroMezzaroba/aerei-radar/releases/latest">APK</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://pietromezzaroba.github.io/sintonia-sdr/"><img src="https://pietromezzaroba.github.io/sintonia-sdr/img/aprs.webp" alt="Sintonia SDR: spettro, cascata e due pacchetti APRS decodificati" width="100%"></a>
-      <h3><a href="https://pietromezzaroba.github.io/sintonia-sdr/">Sintonia SDR</a></h3>
-      Spettro, cascata e 19 decoder (ACARS, AIS, APRS, FT8, RDS, SSTV…) più uno scanner VHF e UHF che dice chi trasmette. Basata su RF Analyzer, decoder in Rust.
-      <br><br><a href="https://github.com/PietroMezzaroba/sintonia-sdr">Codice</a> · <a href="https://github.com/PietroMezzaroba/sintonia-sdr/releases/latest">APK</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://pietromezzaroba.github.io/volo-cockpit/"><img src="https://pietromezzaroba.github.io/volo-cockpit/img/volo.webp" alt="Volo Cockpit: 11.278 metri in crociera su campo viola, con il profilo della quota" width="100%"></a>
-      <h3><a href="https://pietromezzaroba.github.io/volo-cockpit/">Volo Cockpit</a></h3>
-      Il volo dal finestrino coi sensori del telefono: quota, fasi, cabina, satelliti e spoofing, CSV che parte da solo al decollo. Motore in Rust.
-      <br><br><a href="https://github.com/PietroMezzaroba/volo-cockpit">Codice</a> · <a href="https://github.com/PietroMezzaroba/volo-cockpit/releases/latest">APK</a>
-    </td>
-  </tr>
-</table>
+<p><a href="https://pietromezzaroba.github.io/aerei-radar/"><img src="img/aerei-radar.png" alt="Aerei Radar: gli aerei di prova sulla mappa, colorati per quota" width="33.3%"></a><a href="https://pietromezzaroba.github.io/sintonia-sdr/"><img src="img/sintonia-sdr.png" alt="Sintonia SDR: 144,800 MHz, un segnale APRS di prova" width="33.3%"></a><a href="https://pietromezzaroba.github.io/volo-cockpit/"><img src="img/volo-cockpit.png" alt="Volo Cockpit: 11.278 metri in crociera" width="33.3%"></a></p>
+
+- **[Aerei Radar](https://pietromezzaroba.github.io/aerei-radar/)**: Attacchi una chiavetta RTL-SDR alla USB-C e gli aerei ADS-B compaiono sulla mappa, anche senza rete. Il colore è la quota. [Codice](https://github.com/PietroMezzaroba/aerei-radar), [APK](https://github.com/PietroMezzaroba/aerei-radar/releases/latest)
+- **[Sintonia SDR](https://pietromezzaroba.github.io/sintonia-sdr/)**: Spettro, cascata, 19 decoder (ACARS, AIS, APRS, FT8, RDS, SSTV…) e uno scanner che dice chi trasmette. Il colore è la forza del segnale. Basata su RF Analyzer, decoder in Rust. [Codice](https://github.com/PietroMezzaroba/sintonia-sdr), [APK](https://github.com/PietroMezzaroba/sintonia-sdr/releases/latest)
+- **[Volo Cockpit](https://pietromezzaroba.github.io/volo-cockpit/)**: Quota, fasi del volo, cabina, satelliti e cosa c'è sotto, coi sensori del telefono. Arancio vicino a terra, viola in crociera. Motore in Rust. [Codice](https://github.com/PietroMezzaroba/volo-cockpit), [APK](https://github.com/PietroMezzaroba/volo-cockpit/releases/latest)
+
+Le pagine si toccano: scegli un aereo, trascina il volo, gira la sintonia.
 
 ## E-paper
 
