@@ -21,10 +21,10 @@ Radio, antenne, telefoni e firmware per cose che non dovrebbero averne uno. Di g
       <br><br><a href="https://github.com/PietroMezzaroba/sintonia-sdr">Codice</a> · <a href="https://github.com/PietroMezzaroba/sintonia-sdr/releases/latest">APK</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://pietromezzaroba.github.io/gpstest/"><img src="https://pietromezzaroba.github.io/gpstest/img/volo.webp" alt="GPSTest Volo: pagina Volo con fasi del volo e quota cabina" width="100%"></a>
-      <h3><a href="https://pietromezzaroba.github.io/gpstest/">GPSTest Volo</a></h3>
-      Il GNSS del telefono dal finestrino: fasi del volo, quota cabina, rilevatore di spoofing con Galileo OSNMA, CSV che parte da solo al decollo.
-      <br><br><a href="https://github.com/PietroMezzaroba/gpstest">Codice</a> · <a href="https://github.com/PietroMezzaroba/gpstest/releases/latest">APK</a>
+      <a href="https://pietromezzaroba.github.io/volo-cockpit/"><img src="https://pietromezzaroba.github.io/volo-cockpit/img/volo.webp" alt="Volo Cockpit: 11.278 metri in crociera su campo viola, con il profilo della quota" width="100%"></a>
+      <h3><a href="https://pietromezzaroba.github.io/volo-cockpit/">Volo Cockpit</a></h3>
+      Il volo dal finestrino coi sensori del telefono: quota, fasi, cabina, satelliti e spoofing, CSV che parte da solo al decollo. Motore in Rust.
+      <br><br><a href="https://github.com/PietroMezzaroba/volo-cockpit">Codice</a> · <a href="https://github.com/PietroMezzaroba/volo-cockpit/releases/latest">APK</a>
     </td>
   </tr>
 </table>
